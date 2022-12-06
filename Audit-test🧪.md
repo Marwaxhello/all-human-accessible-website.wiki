@@ -11,7 +11,7 @@ Het persoonlijk platform (chatbox), heeft een accessibility score van 95%. Een h
 ## Oplossing
 <img width="700" alt="Screenshot 2022-12-06 at 11 36 27" src="https://user-images.githubusercontent.com/112861555/205888623-712c3159-ba0e-4532-8961-c889951cadbd.png">
 
-Voor meer informatie over hoe ik een oplossing heb gevonden zie [Ontwerpen](https://github.com/Marwaxhello/all-human-accessible-website/wiki/Ontwerpen%E2%9C%8F%EF%B8%8F) (wiki)
+Voor meer informatie over hoe ik het heb opgelost zie [Ontwerpen](https://github.com/Marwaxhello/all-human-accessible-website/wiki/Ontwerpen%E2%9C%8F%EF%B8%8F) (wiki)
 
 
 ## Screenreader test 🖥️🥜
