@@ -32,10 +32,3 @@ Dus om het kort te houden allemaal fails wat betreft het contrast. Hier heb ik d
 <img width="500" alt="Screenshot 2022-12-06 at 11 21 46" src="https://user-images.githubusercontent.com/112861555/205885388-a7bc0635-d941-4383-ad25-5a576e47d833.png">
 
 <img width="800" alt="Screenshot 2022-12-06 at 11 33 25" src="https://user-images.githubusercontent.com/112861555/205887918-09987cd7-9cf7-4cff-9095-2c11deab30f1.png">
-
-
-Illustratie:
-
-De illustratie boven aan, heeft nog lagere contrastverhouding 1,3:1.
-
-De illustratie is niet zo belangrijk, de tekst heeft meer prioriteit is meer belangrijker. Omdat je moet de tekst (informatie)kunnen lezen van de website.
