@@ -16,7 +16,7 @@ Voor meer informatie over hoe ik een oplossing heb gevonden zie [Ontwerpen](http
 
 ## Screenreader test 🖥️🥜
 
-### Tab ⌨️:
+### Tab ⌨️
 Je kunt goed door het chat tappen met je tab knop (toets). Je kunt bijna door het hele platform tappen met je tab toets. Als je de enter knop gebruikt om ergens terecht te komen, lukt dat ook. Typen werkt ook gewoon. De enige probleem die ik heb is dat je niet bij de hart icoontje kan komen.
 
 <img width="400" alt="Screenshot 2022-12-04 at 18 35 51" src="https://user-images.githubusercontent.com/112861555/205506281-c27cd06b-7567-487d-aa14-059ca2a76513.png">
