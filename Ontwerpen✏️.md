@@ -8,6 +8,8 @@ De kleuren #72AFA6 en #FFFFFF (tekst):
 
 Het persoonlijk platform (Chatbox) bestaat vooral uit de kleuren #72AFA6 en #FFFFFF. Door de checklist ben ik achter gekomen dat deze twee kleuren niet zo goed samengaan. Deze twee kleuren samen zijn niet goed, voor de mensen die slechtziend en kleurenblind zijn.
 
+<img width="800" alt="Screenshot 2022-12-05 at 11 32 07" src="https://user-images.githubusercontent.com/112861555/205616022-86863b65-4538-4229-b224-e09d5374298a.png">
+
 De contrast ratio is 2.42 op 1. Dit is niet genoeg.
 
 Hier kwam het volgende resultaat uit:
@@ -21,8 +23,15 @@ Dus om het kort te houden allemaal fails wat betreft het contrast. Hier heb ik d
 
 <img width="800" alt="Screenshot 2022-12-05 at 12 04 39" src="https://user-images.githubusercontent.com/112861555/205624710-88e21642-534b-49cf-a3be-b7262dac0496.png">
 
+<img width="400" alt="Screenshot 2022-12-06 at 11 15 18" src="https://user-images.githubusercontent.com/112861555/205883720-9f86c484-1348-45d8-9d1e-615d7e389afd.png">
 
-<img width="800" alt="Screenshot 2022-12-05 at 11 32 07" src="https://user-images.githubusercontent.com/112861555/205616022-86863b65-4538-4229-b224-e09d5374298a.png">
+<img width="800" alt="Screenshot 2022-12-06 at 11 22 30" src="https://user-images.githubusercontent.com/112861555/205885229-2c931bdd-64e7-48bc-8b69-ca2c1e3cfc14.png">
+
+<img width="500" alt="Screenshot 2022-12-06 at 11 21 13" src="https://user-images.githubusercontent.com/112861555/205885357-71e2ea40-bd49-45ed-a7d8-8206f8a75cd8.png">
+
+<img width="500" alt="Screenshot 2022-12-06 at 11 21 46" src="https://user-images.githubusercontent.com/112861555/205885388-a7bc0635-d941-4383-ad25-5a576e47d833.png">
+
+<img width="800" alt="Screenshot 2022-12-06 at 11 33 25" src="https://user-images.githubusercontent.com/112861555/205887918-09987cd7-9cf7-4cff-9095-2c11deab30f1.png">
 
 
 Illustratie:
